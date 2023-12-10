@@ -9,4 +9,7 @@ Step 2:code execution and display as the server running at the port
 Step 3:Then display the output as given
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/b2f4b41c-abdf-4fb9-b951-2c2e7ae558b0)
 
+![image](https://github.com/karthika-03/7376222IT165/assets/153416224/08af7c81-e4a6-4680-a2cc-7d50489e83a3)
+
+
 
