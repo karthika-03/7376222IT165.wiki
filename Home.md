@@ -32,6 +32,9 @@ Step 4:
 
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/6bdcb3b0-f1d6-4752-a214-ac26d0cea930)
 
+![image](https://github.com/karthika-03/7376222IT165/assets/153416224/54ae7cd3-3c76-48a5-99b0-33b67ae57de9)
+
+
 
 
 
