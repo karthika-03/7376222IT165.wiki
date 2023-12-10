@@ -8,6 +8,17 @@ Step 2:code execution and display as the server running at the port
 
 Step 3:Then display the output as given
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/b2f4b41c-abdf-4fb9-b951-2c2e7ae558b0)
+![image](https://github.com/karthika-03/7376222IT165/assets/153416224/ad0a1edc-c933-4399-ab55-19478b37dde6)
+
+
+![image](https://github.com/karthika-03/7376222IT165/assets/153416224/1c14b104-278e-44ae-8ecc-81536465055b)
+![image](https://github.com/karthika-03/7376222IT165/assets/153416224/61a13ff6-eb58-499f-b12c-3c944cd57d90)
+
+
+![image](https://github.com/karthika-03/7376222IT165/assets/153416224/2bc7ed9c-965b-4f1a-b72c-55da342b6bce)
+![image](https://github.com/karthika-03/7376222IT165/assets/153416224/4669511f-2d68-4816-86cb-5e7c244cbe75)
+![image](https://github.com/karthika-03/7376222IT165/assets/153416224/5f6bc9e7-e89a-4fee-b064-23dce0d7c312)
+
 
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/08af7c81-e4a6-4680-a2cc-7d50489e83a3)
 
