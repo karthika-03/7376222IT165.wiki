@@ -6,7 +6,7 @@ Step 1:Installation of node.js adn istalling the required packages in command pr
 
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/063958c4-c16b-415e-964d-14ef15bc5802)
 
-Step 2:code execution and display as the server running at the port
+Step 2:Code execution and display as the server running at the port
 
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/48a34d6c-426f-46a2-a69f-3229ba8f357f)
 
@@ -43,7 +43,7 @@ Step 5::Finally output will be displayed as the below format
 
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/08af7c81-e4a6-4680-a2cc-7d50489e83a3)
 
-**Well done!Angular js will executed succesfully!!**
+**Well done! AngularJs will executed succesfully!!**
 
 ****#EXPRESS.JS#****
 
@@ -121,7 +121,7 @@ Step 4::Then modify some changes in the code to display the restAPI. Final outpu
 
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/d1e8db0e-6f9f-43f3-9db8-a7e40990d33a)
 
-=>Then create directories inside the app such as config,controllers,models and routes and then create file under every directories and store the datas by copying the code.Then finally save all the files inside the directories.
+=>Then create directories inside the app such as config, controllers, models and routes and then create file under every directories and store the datas by copying the code.Then finally save all the files inside the directories.
 
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/a07d63df-f0af-4fee-ade9-ad4bf1873322)
 
@@ -129,5 +129,5 @@ Step 4::Then modify some changes in the code to display the restAPI. Final outpu
  
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/310ae5cc-38b5-43fb-8908-62f88f3e616e)
 
-****Successfully created my database connection ****
+**Successfully created my database connection**
 
