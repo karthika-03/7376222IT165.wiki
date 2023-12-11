@@ -2,7 +2,7 @@ Welcome to wiki!!7376222IT165
                          
                                                                    **MEAN STACK**
 
-https://res.cloudinary.com/practicaldev/image/fetch/s--30hNTxv1--/c_imagga_scale,f_auto,fl_progressive,h_900,q_auto,w_1600/https://dev-to-uploads.s3.amazonaws.com/uploads/articles/72zhk1k1k6wt8hd11egu.png
+https://www.google.com/url?sa=i&url=https%3A%2F%2Fdev.to%2Fabdurrkhalid333%2Fwhat-i-learned-from-developing-a-mean-stack-project-405j&psig=AOvVaw03YoT2zkljQwJwTm8AbNAU&ust=1702378085799000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCIiWq9yah4MDFQAAAAAdAAAAABAI
 
 ****#NODE JS#****
 
