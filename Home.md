@@ -141,10 +141,8 @@ Step 2:Then rechange the POST option and type localhost:8080/api/tutorial,click 
 
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/161b1c5d-cca1-42da-8d88-e280925aacea)
 
-Step 4:Then finally open the mongodb compass there we will receive the final data we entered in postman.Hence successfully created the database.
+Step 3:Then finally open the mongodb compass there we will receive the final data we entered in postman.Hence successfully created the database.
 
-![image](https://github.com/karthika-03/7376222IT165/assets/153416224/f9c0e5e4-84ed-414f-94d6-ec2367d4bb0f)
-
-
+![image](https://github.com/karthika-03/7376222IT165/assets/153416224/62bc4eb5-04a3-4612-9aff-388442e7c8ea)
 
 
