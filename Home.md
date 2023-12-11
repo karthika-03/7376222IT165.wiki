@@ -131,3 +131,8 @@ Step 4::Then modify some changes in the code to display the restAPI. Final outpu
 
                                                 **"Successfully done my database connection!!!"**
 
+**#POSTMAN#**
+
+![image](https://github.com/karthika-03/7376222IT165/assets/153416224/7a0ffb36-9c57-42af-9197-8f1b2f4b268c)
+
+
