@@ -8,9 +8,9 @@ Step 2:code execution and display as the server running at the port
 
 Step 3:Then display the output as given
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/b2f4b41c-abdf-4fb9-b951-2c2e7ae558b0)
-Step 4:
+Step 4:Create a directory called 2_angular.js
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/ad0a1edc-c933-4399-ab55-19478b37dde6)
-
+Step 5:
 
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/1c14b104-278e-44ae-8ecc-81536465055b)
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/61a13ff6-eb58-499f-b12c-3c944cd57d90)
