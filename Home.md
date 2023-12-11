@@ -81,11 +81,9 @@ Step 4::Final output is dispalyed as per given as Hello world - Reg Number - Nam
 =>Create a file called server.js in the nodejs express mongodb folder and copy the code from the bezcoder website and save the code
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/921f7ecb-f206-48fd-92b9-b4260b4a103a)
 
-![image](https://github.com/karthika-03/7376222IT165/assets/153416224/a7ecfda7-df7f-4658-ac32-e377fc769c5b)
-
-
+=>Then use node server.js for run the file 
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/4bde6177-2d54-4abc-a26b-815194bc2f26)
 
-=>Output 
+=>Finally ouptut dispalyed at the port number 8080 in the browser by the way as localhost:8080 and finally output displayed as the below format
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/42e2e72e-d943-4863-af08-5b0c68fe38ff)
 
