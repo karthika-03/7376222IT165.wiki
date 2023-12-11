@@ -45,7 +45,7 @@ Step 5::Finally output will be displayed as the below format
 
 **Well done!Angular js will executed succesfully!!**
 
-****#Express.js#****
+****#EXPRESS.JS#****
 
 Step 1::Create next directory called 4_express.js
 
@@ -66,7 +66,7 @@ Step 4::http://localhost:3000  <-This will be displayed in the terminal and copy
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/17183e45-173b-464b-99e5-c982d1d319e1)
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/de551a8b-072c-470a-81ff-60d47fe4140b)
 
-Step 4::Final output is dispalyed as per given as Hello world - Reg Number - Name
+Step 4::Then modify some changes in the code to display the restAPI. Final output is dispalyed as per given as Hello world - Reg Number - Name
 
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/6bdcb3b0-f1d6-4752-a214-ac26d0cea930)
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/2b9120e4-c7fa-42c1-a9d5-79bc447e12e2)
@@ -95,12 +95,8 @@ Step 4::Final output is dispalyed as per given as Hello world - Reg Number - Nam
 
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/f8fe9d6c-9113-42b7-8fe0-ee332e4027fe)
 
-****#POSTMAN#****
 
-> Installation of postman
-
-
-=>Create a folder called nodejs-express-mongodb.Then choose the folder in vs code and install the packages using npm init command.
+=>Again in vs code create a folder called nodejs-express-mongodb.Then choose the folder in vs code and install the packages using npm init command.
 
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/c9cf7f6f-89d5-4a24-b656-043f8cadf5bc)
 
@@ -125,6 +121,13 @@ Step 4::Final output is dispalyed as per given as Hello world - Reg Number - Nam
 
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/d1e8db0e-6f9f-43f3-9db8-a7e40990d33a)
 
+=>Then create directories inside the app such as config,controllers,models and routes and then create file under every directories and store the datas by copying the code.Then finally save all the files inside the directories.
+
+![image](https://github.com/karthika-03/7376222IT165/assets/153416224/a07d63df-f0af-4fee-ade9-ad4bf1873322)
+
+=>Then change the code inside the server.js file instead of previous code and executing the code which will be display as **server is running on the port and Database is connected!!**
+ 
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/310ae5cc-38b5-43fb-8908-62f88f3e616e)
 
+****Successfully created my database connection ****
 
