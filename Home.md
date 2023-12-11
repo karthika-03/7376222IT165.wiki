@@ -16,7 +16,6 @@ Step 5:
 
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/1c14b104-278e-44ae-8ecc-81536465055b)
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/61a13ff6-eb58-499f-b12c-3c944cd57d90)
-![image](https://github.com/karthika-03/7376222IT165/assets/153416224/2b9120e4-c7fa-42c1-a9d5-79bc447e12e2)
 
 
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/2bc7ed9c-965b-4f1a-b72c-55da342b6bce)
@@ -36,6 +35,8 @@ Step 5:
 
 
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/6bdcb3b0-f1d6-4752-a214-ac26d0cea930)
+![image](https://github.com/karthika-03/7376222IT165/assets/153416224/2b9120e4-c7fa-42c1-a9d5-79bc447e12e2)
+
 
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/54ae7cd3-3c76-48a5-99b0-33b67ae57de9)
 
