@@ -2,6 +2,8 @@ Welcome to wiki!!7376222IT165
                          
                                                                    **MEAN STACK**
 
+https://res.cloudinary.com/practicaldev/image/fetch/s--30hNTxv1--/c_imagga_scale,f_auto,fl_progressive,h_900,q_auto,w_1600/https://dev-to-uploads.s3.amazonaws.com/uploads/articles/72zhk1k1k6wt8hd11egu.png
+
 ****#NODE JS#****
 
 Step 1:Installation of node.js adn istalling the required packages in command prompt with npm -v as command
