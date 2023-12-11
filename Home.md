@@ -2,11 +2,10 @@ Welcome to wiki!!7376222IT165
                          
                                                                    **MEAN STACK**
 
-https://www.google.com/url?sa=i&url=https%3A%2F%2Fdev.to%2Fabdurrkhalid333%2Fwhat-i-learned-from-developing-a-mean-stack-project-405j&psig=AOvVaw03YoT2zkljQwJwTm8AbNAU&ust=1702378085799000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCIiWq9yah4MDFQAAAAAdAAAAABAI
 
 ****#NODE JS#****
 
-Step 1:Installation of node.js adn istalling the required packages in command prompt with npm -v as command
+Step 1:Installation of node.js and installing the required packages in command prompt with npm -v as command
 
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/063958c4-c16b-415e-964d-14ef15bc5802)
 
