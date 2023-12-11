@@ -14,7 +14,7 @@ Step 3:Then open the browser for final output by the url localhost:port number
 
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/b2f4b41c-abdf-4fb9-b951-2c2e7ae558b0)
 
-Step 4:
+Step 4:Renaming the title by my name
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/ad0a1edc-c933-4399-ab55-19478b37dde6)
 
 ****#ANGULAR.JS#****
@@ -46,6 +46,9 @@ Step 2::Then execute npm init command for installing json packages
 
 Step 3::Then open node index.js and code the programme for final output
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/2317336b-d922-4d9f-86c2-a2dbcb2e2242)
+
+![image](https://github.com/karthika-03/7376222IT165/assets/153416224/17183e45-173b-464b-99e5-c982d1d319e1)
+
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/de551a8b-072c-470a-81ff-60d47fe4140b)
 
 Step 4::Final output is dispalyed as per given as Hello world - Reg Number - Name
