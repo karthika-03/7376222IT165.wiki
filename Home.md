@@ -44,7 +44,7 @@ Step 4::Then use command cd 7376222IT165
 
 Step 5::Finally output will be displayed as the below format
 
-![image](https://github.com/karthika-03/7376222IT165/assets/153416224/08af7c81-e4a6-4680-a2cc-7d50489e83a3)
+![image](https://github.com/karthika-03/7376222IT165/assets/153416224/0df03df3-2f43-4168-a730-ecebf52eb152)
 
 **Well done! AngularJs will executed succesfully!!**
 
