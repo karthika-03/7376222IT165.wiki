@@ -70,13 +70,15 @@ Step 4::Final output is dispalyed as per given as Hello world - Reg Number - Nam
 =>Installation of postman
 
 ....
-=>Create a folder called nodejs-express-mongodb.Then choose the folder in vs code and create a fike called server.js in the mentioned folder.
+=>Create a folder called nodejs-express-mongodb.Then choose the folder in vs code and install the packages using npm init command.
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/c9cf7f6f-89d5-4a24-b656-043f8cadf5bc)
+
+=>Then install the packages using  npm install express mongoose cors --save command
 
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/839e16c0-fb79-49d1-b113-fcdc4eaa357e)
 
 
-
+=>Create a file called server.js in the nodejs express mongodb folder and copy the code from the bezcoder website and save the code
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/921f7ecb-f206-48fd-92b9-b4260b4a103a)
 
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/a7ecfda7-df7f-4658-ac32-e377fc769c5b)
