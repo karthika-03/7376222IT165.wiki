@@ -86,13 +86,9 @@ Step 5::Then modify some changes in the code to display the restAPI. Final outpu
 
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/7e360db1-f17f-453e-80e9-283df0c14399)
 
-=>Mongoshell collection:
+=>Mongoshell collection and creating the first record:
 
-![image](https://github.com/karthika-03/7376222IT165/assets/153416224/0ce3e081-d811-4d41-be1b-9a43f2c9a442)
-
-=>Creating the object:
-
-![image](https://github.com/karthika-03/7376222IT165/assets/153416224/db904a64-fb80-4db6-8a4e-90482f92be3f)
+![image](https://github.com/karthika-03/7376222IT165/assets/153416224/a44f3d7b-4092-41cd-975b-fff2e392e169)
 
 =>To see the contents in the object:
 
