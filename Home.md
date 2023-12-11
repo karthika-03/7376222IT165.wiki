@@ -70,6 +70,7 @@ Step 4::Final output is dispalyed as per given as Hello world - Reg Number - Nam
 =>Installation of postman
 
 ....
+=>Create a folder called nodejs-express-mongodb.Then choose the folder in vs code and create a fike called server.js in the mentioned folder.
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/c9cf7f6f-89d5-4a24-b656-043f8cadf5bc)
 
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/839e16c0-fb79-49d1-b113-fcdc4eaa357e)
@@ -81,4 +82,8 @@ Step 4::Final output is dispalyed as per given as Hello world - Reg Number - Nam
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/a7ecfda7-df7f-4658-ac32-e377fc769c5b)
 
 
+![image](https://github.com/karthika-03/7376222IT165/assets/153416224/4bde6177-2d54-4abc-a26b-815194bc2f26)
+
+=>Output 
+![image](https://github.com/karthika-03/7376222IT165/assets/153416224/42e2e72e-d943-4863-af08-5b0c68fe38ff)
 
