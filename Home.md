@@ -1,6 +1,6 @@
 Welcome to wiki!!7376222IT165
                          
-                                                                   **MEAN STACK**
+                                                                 **MEAN STACK**
 
 
 ****#NODE JS#****
