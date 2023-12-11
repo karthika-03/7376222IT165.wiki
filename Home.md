@@ -133,6 +133,18 @@ Step 4::Then modify some changes in the code to display the restAPI. Final outpu
 
 **#POSTMAN#**
 
+Step 1:Choose the option get option and past the code and give localhost:8080 in search bar.Then give send option it will display the output as the below format will be be executed by the code in server.js.
+
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/7a0ffb36-9c57-42af-9197-8f1b2f4b268c)
+
+Step 2:Then rechange the POST option and type localhost:8080/api/tutorial,click the none option inside none there will show some more options .There we have to choose the raw button and JSON option,then paste the code given and click the send option..it will send the message..
+
+![image](https://github.com/karthika-03/7376222IT165/assets/153416224/161b1c5d-cca1-42da-8d88-e280925aacea)
+
+Step 4:Then finally open the mongodb compass there we will receive the final data we entered in postman.Hence successfully created the database.
+
+![image](https://github.com/karthika-03/7376222IT165/assets/153416224/f9c0e5e4-84ed-414f-94d6-ec2367d4bb0f)
+
+
 
 
