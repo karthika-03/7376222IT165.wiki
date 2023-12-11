@@ -40,6 +40,13 @@ Step 5:
 
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/54ae7cd3-3c76-48a5-99b0-33b67ae57de9)
 
+=>Installation of Mongodb Compass 
+![image](https://github.com/karthika-03/7376222IT165/assets/153416224/7e360db1-f17f-453e-80e9-283df0c14399)
+
+=>Mongosh collection
+![image](https://github.com/karthika-03/7376222IT165/assets/153416224/0ce3e081-d811-4d41-be1b-9a43f2c9a442)
+
+
 
 
 
