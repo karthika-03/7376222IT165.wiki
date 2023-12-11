@@ -44,8 +44,12 @@ Step 2::Then execute npm init command for installing json packages
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/7f8c479c-bb0b-44e7-a4a9-fd61c7781c16)
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/ccc76869-f9ed-4dac-8da7-ecdeb720e42b)
 
-Step 3::Then open node index.js and code the programme for final output
-![image](https://github.com/karthika-03/7376222IT165/assets/153416224/2317336b-d922-4d9f-86c2-a2dbcb2e2242)
+Step 3::Then open node index.js and code the programme and finally it will executed with port number
+
+![image](https://github.com/karthika-03/7376222IT165/assets/153416224/f7a159e5-da6b-4c9c-859d-e343953f58cb)
+![image](https://github.com/karthika-03/7376222IT165/assets/153416224/69199f06-5435-4c77-b487-3b1cb58a3c6b)
+
+Step 4: http://localhost:3000-this will be displayed in the terminal and copy this url and paste in the web browser for the final output 
 
 ![image](https://github.com/karthika-03/7376222IT165/assets/153416224/17183e45-173b-464b-99e5-c982d1d319e1)
 
